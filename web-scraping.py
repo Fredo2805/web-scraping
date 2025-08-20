@@ -15,5 +15,6 @@ if response.status_code == 200:
     quotes = soup.find_all('div', class_='tb-planes')
     for quote in quotes:
         print(quote.get_text(strip=True))
+    print("PROCESO EXITOSO!")
 else:
     print(f"Failed to retrieve page: {response.status_code}")
